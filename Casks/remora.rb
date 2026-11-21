@@ -1,6 +1,6 @@
 cask "remora" do
-  version "0.5.0"
-  sha256 "68faa28bb01a9691c9a01b42418a4fb65600dca386fd090458d3de7862b79893"
+  version "0.6.0"
+  sha256 "ed67e538778d4f658aa9d373545881cd18b48baf06d676874ea23b74feb59a38"
 
   url "https://github.com/stoatworks-labs/remora/releases/download/v#{version}/remora-#{version}-macos-universal.dmg"
   name "Remora"
