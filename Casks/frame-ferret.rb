@@ -1,6 +1,6 @@
 cask "frame-ferret" do
-  version "0.4.0"
-  sha256 "75003032b1337fa6e1b916d5582e6ca2fa4a9c45ac587830316019f22901396d"
+  version "0.5.0"
+  sha256 "48a44ea0dbd01d7b3fa40b5738869567b2eb403252cfd61748952f33449505fc"
 
   url "https://github.com/stoatworks-labs/frame-ferret/releases/download/v#{version}/frame-ferret-#{version}-macos-universal.dmg"
   name "Frame Ferret"
