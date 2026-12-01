@@ -1,6 +1,6 @@
 cask "blackmatrix" do
-  version "0.4.2"
-  sha256 "63796816e7ad5ccdbb10f9a35533096c781a865475ab71c730bd004d57af4b90"
+  version "0.4.3"
+  sha256 "7fcf52d4b352a3478f05e8d4280835d50896aa46112defd2aab1a3ccded1185d"
 
   url "https://github.com/stoatworks-labs/blackmatrix/releases/download/v#{version}/blackmatrix-#{version}-macos-universal.dmg"
   name "BlackMatrix"

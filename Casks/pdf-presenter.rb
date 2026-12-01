@@ -1,6 +1,6 @@
 cask "pdf-presenter" do
-  version "1.7.3"
-  sha256 "9c6a052d352f3564cd034f1aa9107ec5e8123dcaeb7f17ed1cce7d12dba3d8ef"
+  version "1.7.4"
+  sha256 "424349f93b5c124b99574778eb459ee94ee55bb74a02112dfff20b9583a117ef"
 
   url "https://github.com/stoatworks-labs/pdf-presenter/releases/download/v#{version}/pdf-presenter-#{version}-universal.dmg"
   name "PDF Presenter"

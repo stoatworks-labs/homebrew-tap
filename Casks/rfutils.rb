@@ -1,6 +1,6 @@
 cask "rfutils" do
-  version "0.5.2"
-  sha256 "65d2e27f41320be97aa11c03b32629c4a4dc874b47506d6f2e08902c99796f03"
+  version "0.6.0"
+  sha256 "8c49c34506314b8b18938a1c8a9ab9aa6220d8ca58da6537da89438386e94d50"
 
   url "https://github.com/stoatworks-labs/RFutils/releases/download/v#{version}/rfutils-#{version}-macos-universal.dmg"
   name "RFutils"

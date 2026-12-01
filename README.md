@@ -60,31 +60,31 @@ spctl -a -vvv -t install "$(brew --cache --cask stoatworks-labs/tap/pdf-presente
 <!-- casks:start -->
 | Application | Cask | Version | Runs on | State |
 | --- | --- | --- | --- | --- |
-| [animATEM](https://stoatworks-labs.com/software/animatem/) | `animatem` | 0.2.3 | Apple Silicon, Intel | Released |
+| [animATEM](https://stoatworks-labs.com/software/animatem/) | `animatem` | 0.2.4 | Apple Silicon, Intel | Released |
 | [Aquilon VPU Map](https://stoatworks-labs.com/software/aquilon-vpu-map/) | `aquilon-vpu-map` | 1.4.0 | Universal | Field testing |
-| [ATEM Fleet Admin](https://stoatworks-labs.com/software/atem-fleet-admin/) | `atem-fleet-admin` | 0.4.9 | Universal | Field testing |
-| [ATEM Overseer](https://stoatworks-labs.com/software/atem-overseer/) | `atem-overseer` | 0.3.11 | Universal | Field testing |
-| [atem-scopes](https://stoatworks-labs.com/software/atem-scopes/) | `atem-scopes` | 0.2.4 | Apple Silicon, Intel | Released |
+| [ATEM Fleet Admin](https://stoatworks-labs.com/software/atem-fleet-admin/) | `atem-fleet-admin` | 0.4.10 | Universal | Field testing |
+| [ATEM Overseer](https://stoatworks-labs.com/software/atem-overseer/) | `atem-overseer` | 0.3.12 | Universal | Field testing |
+| [atem-scopes](https://stoatworks-labs.com/software/atem-scopes/) | `atem-scopes` | 0.2.5 | Apple Silicon, Intel | Released |
 | [automitti](https://stoatworks-labs.com/software/automitti/) | `automitti` | 0.2.1 | Universal | Beta |
 | [av-launcher](https://stoatworks-labs.com/software/av-launcher/) | `av-launcher` | 0.3.2 | Universal | Released |
-| [BlackMatrix](https://stoatworks-labs.com/software/blackmatrix/) | `blackmatrix` | 0.4.2 | Universal | Field proven |
-| [Flock](https://stoatworks-labs.com/software/flock/) | `flock-manager` | 0.2.7 | Universal | Field proven |
+| [BlackMatrix](https://stoatworks-labs.com/software/blackmatrix/) | `blackmatrix` | 0.4.3 | Universal | Field proven |
+| [Flock](https://stoatworks-labs.com/software/flock/) | `flock-manager` | 0.2.8 | Universal | Field proven |
 | [Frame Ferret](https://stoatworks-labs.com/software/frame-ferret/) | `frame-ferret` | 0.5.0 | Universal | Field testing |
-| [LEQtion](https://stoatworks-labs.com/software/leqtion/) | `leqtion` | 0.1.3 | Apple Silicon, Intel | Field testing |
+| [LEQtion](https://stoatworks-labs.com/software/leqtion/) | `leqtion` | 0.1.4 | Apple Silicon, Intel | Field testing |
 | [LivePremier Plus](https://stoatworks-labs.com/software/livepremier-plus/) | `livepremier-plus` | 0.20.0 | Universal | Field testing |
 | [Meerkat](https://stoatworks-labs.com/software/meerkat/) | `meerkat` | 0.2.0 | Universal | Beta |
 | [openRCS](https://stoatworks-labs.com/software/openrcs/) | `openrcs` | 0.11.3 | Universal | Released |
-| [PDF Presenter](https://stoatworks-labs.com/software/pdf-presenter/) | `pdf-presenter` | 1.7.3 | Universal | Field proven |
-| [Peephole](https://stoatworks-labs.com/software/peephole/) | `peephole` | 0.1.2 | Universal | Field proven |
-| [Presentation Commander — Client](https://stoatworks-labs.com/software/presentation-commander-client/) | `presentation-commander-client` | 1.3.2 | Apple Silicon, Intel | Field testing |
-| [Presentation Commander — Server](https://stoatworks-labs.com/software/presentation-commander-server/) | `presentation-commander-server` | 1.1.4 | Apple Silicon, Intel | Field testing |
-| [Remora](https://stoatworks-labs.com/software/remora/) | `remora` | 0.6.0 | Universal | Beta |
+| [PDF Presenter](https://stoatworks-labs.com/software/pdf-presenter/) | `pdf-presenter` | 1.7.4 | Universal | Field proven |
+| [Peephole](https://stoatworks-labs.com/software/peephole/) | `peephole` | 0.2.0 | Universal | Field proven |
+| [Presentation Commander — Client](https://stoatworks-labs.com/software/presentation-commander-client/) | `presentation-commander-client` | 1.3.3 | Apple Silicon, Intel | Field testing |
+| [Presentation Commander — Server](https://stoatworks-labs.com/software/presentation-commander-server/) | `presentation-commander-server` | 1.1.5 | Apple Silicon, Intel | Field testing |
+| [Remora](https://stoatworks-labs.com/software/remora/) | `remora` | 0.7.0 | Universal | Beta |
 | [Resolve Configurator](https://stoatworks-labs.com/software/resolve-configurator/) | `resolve-configurator` | 0.1.6 | Universal | Field testing |
-| [RFutils](https://stoatworks-labs.com/software/rfutils/) | `rfutils` | 0.5.2 | Universal | Released |
+| [RFutils](https://stoatworks-labs.com/software/rfutils/) | `rfutils` | 0.6.0 | Universal | Released |
 | [Show Mode](https://stoatworks-labs.com/software/showmode/) | `showmode` | 0.6.0 | Universal | Field proven |
-| [Showbook](https://stoatworks-labs.com/software/showbook/) | `showbook` | 0.2.0 | Universal | In development |
+| [Showbook](https://stoatworks-labs.com/software/showbook/) | `showbook` | 0.2.1 | Universal | In development |
 | [SimpleCue](https://stoatworks-labs.com/software/simplecue/) | `simplecue` | 0.5.3 | Universal | Field testing |
-| [simpleVIS](https://stoatworks-labs.com/software/simplevis/) | `simplevis` | 0.4.4 | Universal | Field testing |
+| [simpleVIS](https://stoatworks-labs.com/software/simplevis/) | `simplevis` | 0.4.5 | Universal | Field testing |
 | [SRT Router](https://stoatworks-labs.com/software/srt-router/) | `srt-router` | 0.2.7 | Universal | Field testing |
 | [System Graft](https://stoatworks-labs.com/software/system-graft/) | `system-graft` | 0.2.3 | Universal | Field testing |
 | [WebLinked](https://stoatworks-labs.com/software/weblinked/) | `weblinked` | 1.3.1 | Apple Silicon | Field proven |

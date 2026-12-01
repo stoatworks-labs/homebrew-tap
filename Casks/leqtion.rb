@@ -1,13 +1,13 @@
 cask "leqtion" do
-  version "0.1.3"
+  version "0.1.4"
 
   on_arm do
-    sha256 "aede87301e784bc5cc09eb76a4e4f2d66b7da7152a8fad6beb739a38f9bb1f61"
+    sha256 "de29de1b42f6c04bff78d2b9eb83688f88f088ac299cd6018d2a1ec2cec8721c"
 
     url "https://github.com/stoatworks-labs/LEQtion/releases/download/v#{version}/leqtion-#{version}-macos-aarch64.dmg"
   end
   on_intel do
-    sha256 "67c49fbdae0ae410b25b48bd988d54aeed81973f09f0c7eecb0eb9c46c37dd50"
+    sha256 "07f13b97f1a1fe48838108ff052054ea8cf7cae4e4b59ebbbccc489898a564a7"
 
     url "https://github.com/stoatworks-labs/LEQtion/releases/download/v#{version}/leqtion-#{version}-macos-x86_64.dmg"
   end

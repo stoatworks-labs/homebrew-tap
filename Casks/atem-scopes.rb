@@ -1,13 +1,13 @@
 cask "atem-scopes" do
-  version "0.2.4"
+  version "0.2.5"
 
   on_arm do
-    sha256 "9477ad379a75a35a71870e06436648fc0e1a04c0b2955966fd169b62866f9771"
+    sha256 "60fd490ab4b6a6d070d173107131c452b38be177c6c9107c85884c14c8280539"
 
     url "https://github.com/stoatworks-labs/atem-scopes/releases/download/v#{version}/atem-scopes-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "ec9d3c5f5cd353ded95373179028a785f9a60050d79e74c80415804ae6d75108"
+    sha256 "bf2cf9cd347d255810f152e815faca4b76a7ea78a441c71381921e52a508d09e"
 
     url "https://github.com/stoatworks-labs/atem-scopes/releases/download/v#{version}/atem-scopes-#{version}.dmg"
   end

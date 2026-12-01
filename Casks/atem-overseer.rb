@@ -1,6 +1,6 @@
 cask "atem-overseer" do
-  version "0.3.11"
-  sha256 "72b73666d2f7954869e1b41de6311524d20da0133dd1c6b9466d56630488939a"
+  version "0.3.12"
+  sha256 "b4477fb7b862808cdb16ae29c689dad59324f1370d8234477a559b245e7dd491"
 
   url "https://github.com/stoatworks-labs/atem-overseer/releases/download/v#{version}/atem-overseer-#{version}-macos-universal.dmg"
   name "ATEM Overseer"
