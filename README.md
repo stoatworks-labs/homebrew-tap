@@ -65,7 +65,7 @@ spctl -a -vvv -t install "$(brew --cache --cask stoatworks-labs/tap/pdf-presente
 | [ATEM Fleet Admin](https://stoatworks-labs.com/software/atem-fleet-admin/) | `atem-fleet-admin` | 0.4.10 | Universal | Field testing |
 | [ATEM Overseer](https://stoatworks-labs.com/software/atem-overseer/) | `atem-overseer` | 0.3.12 | Universal | Field testing |
 | [atem-scopes](https://stoatworks-labs.com/software/atem-scopes/) | `atem-scopes` | 0.2.5 | Apple Silicon, Intel | Released |
-| [automitti](https://stoatworks-labs.com/software/automitti/) | `automitti` | 0.2.1 | Universal | Beta |
+| [autoplayer](https://stoatworks-labs.com/software/autoplayer/) | `autoplayer` | 0.2.1 | Universal | Beta |
 | [av-launcher](https://stoatworks-labs.com/software/av-launcher/) | `av-launcher` | 0.3.2 | Universal | Released |
 | [BlackMatrix](https://stoatworks-labs.com/software/blackmatrix/) | `blackmatrix` | 0.4.3 | Universal | Field proven |
 | [Flock](https://stoatworks-labs.com/software/flock/) | `flock-manager` | 0.2.8 | Universal | Field proven |
@@ -78,7 +78,7 @@ spctl -a -vvv -t install "$(brew --cache --cask stoatworks-labs/tap/pdf-presente
 | [Peephole](https://stoatworks-labs.com/software/peephole/) | `peephole` | 0.2.0 | Universal | Field proven |
 | [Presentation Commander — Client](https://stoatworks-labs.com/software/presentation-commander-client/) | `presentation-commander-client` | 1.3.3 | Apple Silicon, Intel | Field testing |
 | [Presentation Commander — Server](https://stoatworks-labs.com/software/presentation-commander-server/) | `presentation-commander-server` | 1.1.5 | Apple Silicon, Intel | Field testing |
-| [Remora](https://stoatworks-labs.com/software/remora/) | `remora` | 0.7.0 | Universal | Beta |
+| [Remora](https://stoatworks-labs.com/software/remora/) | `remora` | 0.7.1 | Universal | Beta |
 | [Resolve Configurator](https://stoatworks-labs.com/software/resolve-configurator/) | `resolve-configurator` | 0.1.6 | Universal | Field testing |
 | [RFutils](https://stoatworks-labs.com/software/rfutils/) | `rfutils` | 0.6.0 | Universal | Released |
 | [Show Mode](https://stoatworks-labs.com/software/showmode/) | `showmode` | 0.6.0 | Universal | Field proven |
