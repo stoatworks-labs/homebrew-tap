@@ -169,7 +169,7 @@
     "bundleid": "com.stoatworks.remora",
     "minos": "13.0",
     "selected": [
-      "https://github.com/stoatworks-labs/remora/releases/download/v0.7.1/remora-0.7.1-macos-universal.dmg"
+      "https://github.com/stoatworks-labs/remora/releases/download/v0.8.0/remora-0.8.0-macos-universal.dmg"
     ]
   },
   "resolve-configurator": {
@@ -250,6 +250,14 @@
     "minos": null,
     "selected": [
       "https://github.com/stoatworks-labs/wsm-wwb-bridge/releases/download/v1.1.2/wsm-wwb-bridge-1.1.2-macos-universal.dmg"
+    ]
+  },
+  "wyvern": {
+    "app": "Wyvern.app",
+    "bundleid": "io.github.stoatworks-labs.wyvern",
+    "minos": "11.0",
+    "selected": [
+      "https://github.com/stoatworks-labs/wyvern/releases/download/v0.4.0/Wyvern-0.4.0-macos.dmg"
     ]
   }
 }

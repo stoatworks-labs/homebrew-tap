@@ -71,14 +71,14 @@ spctl -a -vvv -t install "$(brew --cache --cask stoatworks-labs/tap/pdf-presente
 | [Flock](https://stoatworks-labs.com/software/flock/) | `flock-manager` | 0.2.8 | Universal | Field proven |
 | [Frame Ferret](https://stoatworks-labs.com/software/frame-ferret/) | `frame-ferret` | 0.5.1 | Universal | Field testing |
 | [LEQtion](https://stoatworks-labs.com/software/leqtion/) | `leqtion` | 0.1.4 | Apple Silicon, Intel | Field testing |
-| [LivePremier Plus](https://stoatworks-labs.com/software/livepremier-plus/) | `livepremier-plus` | 0.21.0 | Universal | Field testing |
+| [LivePremier Plus](https://stoatworks-labs.com/software/livepremier-plus/) | `livepremier-plus` | 0.21.0 | Universal | Field proven |
 | [Meerkat](https://stoatworks-labs.com/software/meerkat/) | `meerkat` | 0.2.0 | Universal | Beta |
 | [openRCS](https://stoatworks-labs.com/software/openrcs/) | `openrcs` | 0.11.3 | Universal | Released |
 | [PDF Presenter](https://stoatworks-labs.com/software/pdf-presenter/) | `pdf-presenter` | 1.7.4 | Universal | Field proven |
 | [Peephole](https://stoatworks-labs.com/software/peephole/) | `peephole` | 0.2.0 | Universal | Field proven |
 | [Presentation Commander — Client](https://stoatworks-labs.com/software/presentation-commander-client/) | `presentation-commander-client` | 1.3.3 | Apple Silicon, Intel | Field testing |
 | [Presentation Commander — Server](https://stoatworks-labs.com/software/presentation-commander-server/) | `presentation-commander-server` | 1.1.5 | Apple Silicon, Intel | Field testing |
-| [Remora](https://stoatworks-labs.com/software/remora/) | `remora` | 0.7.1 | Universal | Beta |
+| [Remora](https://stoatworks-labs.com/software/remora/) | `remora` | 0.8.0 | Universal | Beta |
 | [Resolve Configurator](https://stoatworks-labs.com/software/resolve-configurator/) | `resolve-configurator` | 0.1.6 | Universal | Field testing |
 | [RFutils](https://stoatworks-labs.com/software/rfutils/) | `rfutils` | 0.6.0 | Universal | Released |
 | [Show Mode](https://stoatworks-labs.com/software/showmode/) | `showmode` | 0.6.0 | Universal | Field proven |
@@ -88,8 +88,9 @@ spctl -a -vvv -t install "$(brew --cache --cask stoatworks-labs/tap/pdf-presente
 | [SRT Router](https://stoatworks-labs.com/software/srt-router/) | `srt-router` | 0.2.7 | Universal | Field testing |
 | [System Graft](https://stoatworks-labs.com/software/system-graft/) | `system-graft` | 0.2.3 | Universal | Field testing |
 | [WebLinked](https://stoatworks-labs.com/software/weblinked/) | `weblinked` | 1.3.1 | Apple Silicon | Field proven |
+| [Wyvern](https://stoatworks-labs.com/software/wyvern/) | `wyvern` | 0.4.0 | Universal | Beta |
 
-28 applications.
+29 applications.
 <!-- casks:end -->
 
 Not everything I publish is a macOS application. The Resolume, Resolve and After
