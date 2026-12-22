@@ -1,6 +1,6 @@
 cask "av-launcher" do
-  version "0.3.2"
-  sha256 "3f0b957677cf2e854e4165d9f0216528126d3d75030801cdb6dd89386cdf7027"
+  version "0.4.0"
+  sha256 "e2bca467abcdc97486547616169fdc121fde20226af906099219e50121cc354b"
 
   url "https://github.com/stoatworks-labs/av-launcher/releases/download/v#{version}/av-launcher-#{version}-macos-universal.dmg"
   name "av-launcher"

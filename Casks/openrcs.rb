@@ -1,6 +1,6 @@
 cask "openrcs" do
-  version "0.11.3"
-  sha256 "c3b60d895a5c051f677f11d81510a55a6480b806d4c0db3510b440f2e119c80e"
+  version "0.11.4"
+  sha256 "d38bc77f44aec5ec5642d45a54bfc3372dc62c0629f5406bcc6ef9599e4a752b"
 
   url "https://github.com/stoatworks-labs/openrcs/releases/download/v#{version}/openrcs-#{version}-macos-app.dmg"
   name "openRCS"

@@ -1,6 +1,6 @@
 cask "weblinked" do
-  version "1.3.1"
-  sha256 "3d8759c8dbb05a1b2580d65b4ac9a9721eb833c910430837052d483db767a8c2"
+  version "1.3.2"
+  sha256 "c22202aafea81777489ff766bc33be2a2041823404434b5324eefd547c0548d6"
 
   url "https://github.com/stoatworks-labs/weblinked/releases/download/v#{version}/weblinked-engine-#{version}-macos-arm64.dmg"
   name "WebLinked"

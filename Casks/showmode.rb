@@ -1,6 +1,6 @@
 cask "showmode" do
-  version "0.6.0"
-  sha256 "618321eef1667810fee325840a414e2142ead6814c113cd3c8c3cb98b14fa523"
+  version "0.6.1"
+  sha256 "e2fc2efb94ba10f0879bbe9a0b0ddd47f07b858d0afcf44b7e9c64f33b5e609d"
 
   url "https://github.com/stoatworks-labs/showmode/releases/download/v#{version}/showmode-#{version}-macos-universal.dmg"
   name "Show Mode"

@@ -1,6 +1,6 @@
 cask "meerkat" do
-  version "0.2.0"
-  sha256 "e326fb15472ef894ac35abf1da360fd9f905889005e5f42f8d7d26c291799a07"
+  version "0.2.1"
+  sha256 "157bc1b8c05c79c4717ce599c57686502367a275cc2e97e6ea27eaf9c48594be"
 
   url "https://github.com/stoatworks-labs/meerkat/releases/download/v#{version}/Meerkat_#{version}_universal.dmg"
   name "Meerkat"

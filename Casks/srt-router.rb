@@ -1,6 +1,6 @@
 cask "srt-router" do
-  version "0.2.7"
-  sha256 "561087b1e608a583afec9dd556d86d789ce74313b6c0606f0a91b010b05de23b"
+  version "0.2.8"
+  sha256 "6efb99069a560272636c5582a6efb6d397b9c93713afb4561dc7610faebe3233"
 
   url "https://github.com/stoatworks-labs/srt-router/releases/download/v#{version}/srt-router-#{version}-macos-app.dmg"
   name "SRT Router"

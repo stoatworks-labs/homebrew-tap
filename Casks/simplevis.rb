@@ -1,6 +1,6 @@
 cask "simplevis" do
-  version "0.4.5"
-  sha256 "95108a339e76b0289961156db27ca48f7bbed7e087194174d700b46178db1fd7"
+  version "0.4.6"
+  sha256 "8577ab570dc2e4d8b7158a91eac2b1ae4756530257f9b59bddb01fdf63dfc32a"
 
   url "https://github.com/stoatworks-labs/simpleVIS/releases/download/v#{version}/simpleVIS_#{version}_universal.dmg"
   name "simpleVIS"

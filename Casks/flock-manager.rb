@@ -1,6 +1,6 @@
 cask "flock-manager" do
-  version "0.2.8"
-  sha256 "85fe4f4bf0b6b6000af8eb5e88141dc798daafd21917d5c6fa9129aebde49dbd"
+  version "0.2.10"
+  sha256 "b3d464ace1324ae6d9f53aa973852093314a0f9693cd2d9bf90ea8a17af6d680"
 
   url "https://github.com/stoatworks-labs/flock/releases/download/v#{version}/flock-#{version}-macos-app.dmg"
   name "Flock"

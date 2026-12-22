@@ -1,6 +1,6 @@
 cask "aquilon-vpu-map" do
-  version "1.4.0"
-  sha256 "12904b4e4d06227ddb5dc44848b0f9bfade7f0391cb4162ac7f57186e894a0f3"
+  version "1.4.1"
+  sha256 "66b48c64fd76fc9a731bbdec1911791682f8609eadf9f14e28083d7e09c130f4"
 
   url "https://github.com/stoatworks-labs/aquilon-vpu-map/releases/download/v#{version}/Aquilon.VPU.Map_#{version}_universal.dmg"
   name "Aquilon VPU Map"

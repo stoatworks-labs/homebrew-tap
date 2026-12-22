@@ -13,7 +13,7 @@
     "bundleid": "com.stoatworkslabs.aquilon-vpu-map",
     "minos": "10.13",
     "selected": [
-      "https://github.com/stoatworks-labs/aquilon-vpu-map/releases/download/v1.4.0/Aquilon.VPU.Map_1.4.0_universal.dmg"
+      "https://github.com/stoatworks-labs/aquilon-vpu-map/releases/download/v1.4.1/Aquilon.VPU.Map_1.4.1_universal.dmg"
     ]
   },
   "atem-fleet-admin": {
@@ -37,8 +37,8 @@
     "bundleid": "com.stoatworks.atem-scopes",
     "minos": "13.0",
     "selected": [
-      "https://github.com/stoatworks-labs/atem-scopes/releases/download/v0.2.5/atem-scopes-0.2.5-arm64.dmg",
-      "https://github.com/stoatworks-labs/atem-scopes/releases/download/v0.2.5/atem-scopes-0.2.5.dmg"
+      "https://github.com/stoatworks-labs/atem-scopes/releases/download/v0.2.6/atem-scopes-0.2.6-arm64.dmg",
+      "https://github.com/stoatworks-labs/atem-scopes/releases/download/v0.2.6/atem-scopes-0.2.6.dmg"
     ]
   },
   "automitti": {
@@ -50,11 +50,11 @@
     ]
   },
   "autoplayer": {
-    "app": "automitti.app",
-    "bundleid": "com.allansargeant.automitti",
+    "app": "autoplayer.app",
+    "bundleid": "com.allansargeant.autoplayer",
     "minos": "11.0",
     "selected": [
-      "https://github.com/stoatworks-labs/autoplayer/releases/download/v0.2.1/automitti-0.2.1-macos-universal.dmg"
+      "https://github.com/stoatworks-labs/autoplayer/releases/download/v0.2.2/autoplayer-0.2.2-macos-universal.dmg"
     ]
   },
   "av-launcher": {
@@ -62,7 +62,7 @@
     "bundleid": "com.allansargeant.av-launcher",
     "minos": "10.13",
     "selected": [
-      "https://github.com/stoatworks-labs/av-launcher/releases/download/v0.3.2/av-launcher-0.3.2-macos-universal.dmg"
+      "https://github.com/stoatworks-labs/av-launcher/releases/download/v0.4.0/av-launcher-0.4.0-macos-universal.dmg"
     ]
   },
   "blackmatrix": {
@@ -70,7 +70,7 @@
     "bundleid": "com.allansargeant.blackmatrix",
     "minos": "11.0",
     "selected": [
-      "https://github.com/stoatworks-labs/blackmatrix/releases/download/v0.5.0/blackmatrix-0.5.0-macos-universal.dmg"
+      "https://github.com/stoatworks-labs/blackmatrix/releases/download/v0.5.1/blackmatrix-0.5.1-macos-universal.dmg"
     ]
   },
   "flock": {
@@ -78,7 +78,7 @@
     "bundleid": "com.allansargeant.flock",
     "minos": "10.13",
     "selected": [
-      "https://github.com/stoatworks-labs/flock/releases/download/v0.2.8/flock-0.2.8-macos-app.dmg"
+      "https://github.com/stoatworks-labs/flock/releases/download/v0.2.10/flock-0.2.10-macos-app.dmg"
     ]
   },
   "frame-ferret": {
@@ -94,8 +94,8 @@
     "bundleid": "com.allansargeant.leqtion",
     "minos": "10.15",
     "selected": [
-      "https://github.com/stoatworks-labs/LEQtion/releases/download/v0.1.4/leqtion-0.1.4-macos-aarch64.dmg",
-      "https://github.com/stoatworks-labs/LEQtion/releases/download/v0.1.4/leqtion-0.1.4-macos-x86_64.dmg"
+      "https://github.com/stoatworks-labs/LEQtion/releases/download/v0.1.5/leqtion-0.1.5-macos-aarch64.dmg",
+      "https://github.com/stoatworks-labs/LEQtion/releases/download/v0.1.5/leqtion-0.1.5-macos-x86_64.dmg"
     ]
   },
   "livepremier-plus": {
@@ -111,7 +111,7 @@
     "bundleid": "com.allansargeant.meerkat",
     "minos": "10.15",
     "selected": [
-      "https://github.com/stoatworks-labs/meerkat/releases/download/v0.2.0/Meerkat_0.2.0_universal.dmg"
+      "https://github.com/stoatworks-labs/meerkat/releases/download/v0.2.1/Meerkat_0.2.1_universal.dmg"
     ]
   },
   "micwizard": {
@@ -127,7 +127,7 @@
     "bundleid": "com.allansargeant.openrcs",
     "minos": "10.13",
     "selected": [
-      "https://github.com/stoatworks-labs/openrcs/releases/download/v0.11.3/openrcs-0.11.3-macos-app.dmg"
+      "https://github.com/stoatworks-labs/openrcs/releases/download/v0.11.4/openrcs-0.11.4-macos-app.dmg"
     ]
   },
   "pdf-presenter": {
@@ -135,7 +135,7 @@
     "bundleid": "com.allansargeant.pdf-presenter",
     "minos": "13.0",
     "selected": [
-      "https://github.com/stoatworks-labs/pdf-presenter/releases/download/v1.7.4/pdf-presenter-1.7.4-universal.dmg"
+      "https://github.com/stoatworks-labs/pdf-presenter/releases/download/v1.9.1/pdf-presenter-1.9.1-universal.dmg"
     ]
   },
   "peephole": {
@@ -151,8 +151,8 @@
     "bundleid": "com.presentationcommander.client",
     "minos": "13.0",
     "selected": [
-      "https://github.com/stoatworks-labs/presentation-commander-client/releases/download/v1.3.3/presentation-commander-client-1.3.3-arm64.dmg",
-      "https://github.com/stoatworks-labs/presentation-commander-client/releases/download/v1.3.3/presentation-commander-client-1.3.3-x64.dmg"
+      "https://github.com/stoatworks-labs/presentation-commander-client/releases/download/v1.3.5/presentation-commander-client-1.3.5-arm64.dmg",
+      "https://github.com/stoatworks-labs/presentation-commander-client/releases/download/v1.3.5/presentation-commander-client-1.3.5-x64.dmg"
     ]
   },
   "presentation-commander-server": {
@@ -160,8 +160,8 @@
     "bundleid": "com.presentationcommander.server",
     "minos": "13.0",
     "selected": [
-      "https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.5/presentation-commander-server-1.1.5-arm64.dmg",
-      "https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.5/presentation-commander-server-1.1.5-x64.dmg"
+      "https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.7/presentation-commander-server-1.1.7-arm64.dmg",
+      "https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v1.1.7/presentation-commander-server-1.1.7-x64.dmg"
     ]
   },
   "remora": {
@@ -169,7 +169,7 @@
     "bundleid": "com.stoatworks.remora",
     "minos": "13.0",
     "selected": [
-      "https://github.com/stoatworks-labs/remora/releases/download/v0.9.0/remora-0.9.0-macos-universal.dmg"
+      "https://github.com/stoatworks-labs/remora/releases/download/v0.9.1/remora-0.9.1-macos-universal.dmg"
     ]
   },
   "resolve-configurator": {
@@ -185,7 +185,7 @@
     "bundleid": "com.allansargeant.rfutils",
     "minos": "11.0",
     "selected": [
-      "https://github.com/stoatworks-labs/RFutils/releases/download/v0.6.0/rfutils-0.6.0-macos-universal.dmg"
+      "https://github.com/stoatworks-labs/RFutils/releases/download/v0.6.2/rfutils-0.6.2-macos-universal.dmg"
     ]
   },
   "showbook": {
@@ -193,7 +193,7 @@
     "bundleid": "com.allansargeant.showbook",
     "minos": "10.15",
     "selected": [
-      "https://github.com/stoatworks-labs/showbook/releases/download/v0.2.1/Showbook_0.2.1_universal.dmg"
+      "https://github.com/stoatworks-labs/showbook/releases/download/v0.2.2/Showbook_0.2.2_universal.dmg"
     ]
   },
   "showmode": {
@@ -201,7 +201,7 @@
     "bundleid": "com.stoatworks.showmode",
     "minos": "13.0",
     "selected": [
-      "https://github.com/stoatworks-labs/showmode/releases/download/v0.6.0/showmode-0.6.0-macos-universal.dmg"
+      "https://github.com/stoatworks-labs/showmode/releases/download/v0.6.1/showmode-0.6.1-macos-universal.dmg"
     ]
   },
   "simplecue": {
@@ -209,7 +209,7 @@
     "bundleid": "com.allansargeant.simplecue",
     "minos": null,
     "selected": [
-      "https://github.com/stoatworks-labs/simplecue/releases/download/v0.5.3/simplecue-0.5.3-macos-universal.dmg"
+      "https://github.com/stoatworks-labs/simplecue/releases/download/v0.5.4/simplecue-0.5.4-macos-universal.dmg"
     ]
   },
   "simplevis": {
@@ -217,7 +217,7 @@
     "bundleid": "com.allansargeant.simplevis",
     "minos": "10.13",
     "selected": [
-      "https://github.com/stoatworks-labs/simpleVIS/releases/download/v0.4.5/simpleVIS_0.4.5_universal.dmg"
+      "https://github.com/stoatworks-labs/simpleVIS/releases/download/v0.4.6/simpleVIS_0.4.6_universal.dmg"
     ]
   },
   "srt-router": {
@@ -225,7 +225,7 @@
     "bundleid": "com.allansargeant.srt-router",
     "minos": "10.13",
     "selected": [
-      "https://github.com/stoatworks-labs/srt-router/releases/download/v0.2.7/srt-router-0.2.7-macos-app.dmg"
+      "https://github.com/stoatworks-labs/srt-router/releases/download/v0.2.8/srt-router-0.2.8-macos-app.dmg"
     ]
   },
   "system-graft": {
@@ -241,7 +241,7 @@
     "bundleid": "works.stoat.weblinked",
     "minos": "12.0",
     "selected": [
-      "https://github.com/stoatworks-labs/weblinked/releases/download/v1.3.1/weblinked-engine-1.3.1-macos-arm64.dmg"
+      "https://github.com/stoatworks-labs/weblinked/releases/download/v1.3.2/weblinked-engine-1.3.2-macos-arm64.dmg"
     ]
   },
   "wsm-wwb-bridge": {

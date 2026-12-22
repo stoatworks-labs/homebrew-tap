@@ -1,6 +1,6 @@
 cask "simplecue" do
-  version "0.5.3"
-  sha256 "7ef71d0742950c12a8490fb79bd735a330f4db61489a31b85e78691ea7948047"
+  version "0.5.4"
+  sha256 "b5993abddb7963c5aec673b6593e7f30eb75e633229530b2f6b0147ca8eb8248"
 
   url "https://github.com/stoatworks-labs/simplecue/releases/download/v#{version}/simplecue-#{version}-macos-universal.dmg"
   name "SimpleCue"
