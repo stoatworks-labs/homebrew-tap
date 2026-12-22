@@ -1,13 +1,13 @@
 cask "presentation-commander-server" do
-  version "1.1.7"
+  version "1.1.8"
 
   on_arm do
-    sha256 "deef4479ee2b96d80fe475af529192401f856a00472e7b26982cf6f409bda0ec"
+    sha256 "4f6c21fa893a9dc3ac2453c5133e3bb03783341929d2fe989927a56b838676b3"
 
     url "https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v#{version}/presentation-commander-server-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "5d87412c1ac5f87850dd0f23439df32bd8a32e68fe623631d58ff9555bdfacb2"
+    sha256 "147fcec80b82715b15731bdfcafe0772ca29ba43346a98581eb3910eebcdafc8"
 
     url "https://github.com/stoatworks-labs/presentation-commander-server/releases/download/v#{version}/presentation-commander-server-#{version}-x64.dmg"
   end

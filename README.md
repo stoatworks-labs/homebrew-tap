@@ -76,8 +76,8 @@ spctl -a -vvv -t install "$(brew --cache --cask stoatworks-labs/tap/pdf-presente
 | [openRCS](https://stoatworks-labs.com/software/openrcs/) | `openrcs` | 0.11.4 | Universal | Released |
 | [PDF Presenter](https://stoatworks-labs.com/software/pdf-presenter/) | `pdf-presenter` | 1.9.1 | Universal | Field proven |
 | [Peephole](https://stoatworks-labs.com/software/peephole/) | `peephole` | 0.2.1 | Universal | Field proven |
-| [Presentation Commander — Client](https://stoatworks-labs.com/software/presentation-commander-client/) | `presentation-commander-client` | 1.3.5 | Apple Silicon, Intel | Field testing |
-| [Presentation Commander — Server](https://stoatworks-labs.com/software/presentation-commander-server/) | `presentation-commander-server` | 1.1.7 | Apple Silicon, Intel | Field testing |
+| [Presentation Commander — Client](https://stoatworks-labs.com/software/presentation-commander-client/) | `presentation-commander-client` | 1.3.6 | Apple Silicon, Intel | Field testing |
+| [Presentation Commander — Server](https://stoatworks-labs.com/software/presentation-commander-server/) | `presentation-commander-server` | 1.1.8 | Apple Silicon, Intel | Field testing |
 | [Remora](https://stoatworks-labs.com/software/remora/) | `remora` | 0.9.1 | Universal | Beta |
 | [Resolve Configurator](https://stoatworks-labs.com/software/resolve-configurator/) | `resolve-configurator` | 0.1.6 | Universal | Field testing |
 | [RFutils](https://stoatworks-labs.com/software/rfutils/) | `rfutils` | 0.6.2 | Universal | Released |
