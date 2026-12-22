@@ -1,6 +1,6 @@
 cask "livepremier-plus" do
-  version "0.21.0"
-  sha256 "6264ddeefa6007f630bcde1e0dd986afe7cfd41dc2e8aad6166795071c0e398f"
+  version "0.22.0"
+  sha256 "77a07b3c1706d06c1de0f5d129efc68883c5f54a1d76525c4f2e15600852b266"
 
   url "https://github.com/stoatworks-labs/livepremier-plus/releases/download/v#{version}/livepremier-plus-#{version}-macos-universal.dmg"
   name "LivePremier Plus"

@@ -1,6 +1,6 @@
 cask "peephole" do
-  version "0.2.0"
-  sha256 "6bc2e5dddf842cd59f8deab05aebce87662f87c5d0e277984f9262efe66e8bc3"
+  version "0.2.1"
+  sha256 "93b2bebf49bb63ac62cd77da7e4e3467e168a760497edd4575008a2d54cf76d9"
 
   url "https://github.com/stoatworks-labs/peephole/releases/download/v#{version}/peephole-#{version}-macos-universal.dmg"
   name "Peephole"

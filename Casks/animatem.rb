@@ -1,13 +1,13 @@
 cask "animatem" do
-  version "0.2.4"
+  version "0.2.5"
 
   on_arm do
-    sha256 "9d0a6b6ab80cf57d91a6fad1edd7699d7381da323c318ebc248bc267f294a4e6"
+    sha256 "7cc39b12c1895358a68e08443e91c1d8760ad262d2be5e592e79f330c363cc0b"
 
     url "https://github.com/stoatworks-labs/animATEM/releases/download/v#{version}/animATEM-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "e1f144fe0e56abd994d3fe32b28dc1290abbe3a9e5b524f9daa40c87ff8d9c5b"
+    sha256 "dccdb7c3d9578067d45939b9ba877a2e177dd838d85a5119449ccdae27ac9b06"
 
     url "https://github.com/stoatworks-labs/animATEM/releases/download/v#{version}/animATEM-#{version}.dmg"
   end
