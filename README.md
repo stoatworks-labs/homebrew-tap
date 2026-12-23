@@ -60,9 +60,9 @@ spctl -a -vvv -t install "$(brew --cache --cask stoatworks-labs/tap/pdf-presente
 <!-- casks:start -->
 | Application | Cask | Version | Runs on | State |
 | --- | --- | --- | --- | --- |
-| [animATEM](https://stoatworks-labs.com/software/animatem/) | `animatem` | 0.2.5 | Apple Silicon, Intel | Released |
+| [animATEM](https://stoatworks-labs.com/software/animatem/) | `animatem` | 0.2.6 | Apple Silicon, Intel | Released |
 | [Aquilon VPU Map](https://stoatworks-labs.com/software/aquilon-vpu-map/) | `aquilon-vpu-map` | 1.4.1 | Universal | Field testing |
-| [ATEM Fleet Admin](https://stoatworks-labs.com/software/atem-fleet-admin/) | `atem-fleet-admin` | 0.4.11 | Universal | Field testing |
+| [ATEM Fleet Admin](https://stoatworks-labs.com/software/atem-fleet-admin/) | `atem-fleet-admin` | 0.4.12 | Universal | Field testing |
 | [ATEM Overseer](https://stoatworks-labs.com/software/atem-overseer/) | `atem-overseer` | 0.3.13 | Universal | Field testing |
 | [atem-scopes](https://stoatworks-labs.com/software/atem-scopes/) | `atem-scopes` | 0.2.6 | Apple Silicon, Intel | Released |
 | [autoplayer](https://stoatworks-labs.com/software/autoplayer/) | `autoplayer` | 0.2.2 | Universal | Beta |

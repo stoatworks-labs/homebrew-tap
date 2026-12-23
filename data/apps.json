@@ -4,8 +4,8 @@
     "bundleid": "com.allansargeant.animatem",
     "minos": "13.0",
     "selected": [
-      "https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.5/animATEM-0.2.5-arm64.dmg",
-      "https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.5/animATEM-0.2.5.dmg"
+      "https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.6/animATEM-0.2.6-arm64.dmg",
+      "https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.6/animATEM-0.2.6.dmg"
     ]
   },
   "aquilon-vpu-map": {
@@ -21,7 +21,7 @@
     "bundleid": "com.allansargeant.atem-fleet-admin",
     "minos": "11.0",
     "selected": [
-      "https://github.com/stoatworks-labs/atem-fleet-admin/releases/download/v0.4.11/atem-fleet-admin-0.4.11-macos-universal.dmg"
+      "https://github.com/stoatworks-labs/atem-fleet-admin/releases/download/v0.4.12/atem-fleet-admin-0.4.12-macos-universal.dmg"
     ]
   },
   "atem-overseer": {

@@ -1,6 +1,6 @@
 cask "atem-fleet-admin" do
-  version "0.4.11"
-  sha256 "119be9d7a0d08a3e7d0fa108d04362fcf4dccb369ecd8e4d5c7e321ca16fa571"
+  version "0.4.12"
+  sha256 "1564aadefadc8f749e2171a31a3fa50605b90e0657f56ff568fc9bc7ccf3f265"
 
   url "https://github.com/stoatworks-labs/atem-fleet-admin/releases/download/v#{version}/atem-fleet-admin-#{version}-macos-universal.dmg"
   name "ATEM Fleet Admin"
